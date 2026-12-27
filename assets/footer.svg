@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1b1040"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="170" rx="24" fill="url(#bg)"/>
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">Thanks for visiting!</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#a5b4fc">Let’s build something useful together.</text>
+</svg>
