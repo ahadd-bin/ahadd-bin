@@ -2,7 +2,7 @@
 
 ![Ahad Noor — Software Developer](assets/banner.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Software+Developer;Building+with+C%2B%2B+and+the+Web;PHP+%C2%B7+JavaScript+%C2%B7+MySQL;Open+to+learning+%26+collaboration)](https://github.com/ahadd-bin)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=BSCS+Student+%40+MUST+Multan;C%2B%2B+%C2%B7+DSA+%C2%B7+DBMS%2FMySQL;PHP+%C2%B7+JavaScript+%C2%B7+Web+Development;Open+to+learning+%26+collaboration)](https://github.com/ahadd-bin)
 
 [![GitHub followers](https://img.shields.io/github/followers/ahadd-bin?style=for-the-badge&logo=github&label=Followers&color=111a3a)](https://github.com/ahadd-bin?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/ahadd-bin?style=for-the-badge&logo=github&label=Stars&color=312e81)](https://github.com/ahadd-bin?tab=repositories)
@@ -11,25 +11,26 @@
 
 ## 👋 About Me
 
-I'm **Ahad Noor**, a software developer building practical applications with **C++** and modern web technologies. I enjoy turning ideas into working systems — from console applications and file handling to database-backed web dashboards.
+I'm **Ahad Noor**, an undergraduate Computer Science student in my **3rd semester of BSCS at Multan University of Science & Technology (MUST), Multan, Pakistan**. I previously studied medical sciences before transitioning into Computer Science, and I'm now building a strong foundation in programming, databases and computer systems.
 
 ![About terminal](assets/about-terminal.svg)
 
-- 🔭 Currently building and improving projects with **PHP, JavaScript, MySQL and C++**
-- 🌱 Always learning better ways to design, structure and ship software
-- 🤝 Open to learning, collaboration and interesting project ideas
+- 🎓 BSCS student at **MUST, Multan** · GitHub Student Developer Pack holder
+- 🔭 Currently developing skills in **C++, Data Structures and Algorithms, DBMS, SQL/MySQL, OOP, Operating Systems and Computer Networks**
+- 🌱 Exploring **AI/ML, Cybersecurity, Software Engineering, Database Engineering and Cloud Computing**
+- 🤝 Open to learning, collaboration, internships and interesting project ideas
 - 💬 Ask me about my projects below
 
 ## 🚀 Featured Projects
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| [**Workshop & Event Management System**](https://github.com/ahadd-bin/workshop_event_management_app) | A complete management dashboard for workshops, seminars, conferences, training sessions and other events — with events, participants, organizers, venues, registrations, attendance, payments and feedback modules. | HTML · CSS · JavaScript · PHP/PDO · MySQL · XAMPP · C++ |
+| [**Workshop & Event Management System**](https://github.com/ahadd-bin/workshop_event_management_app) | Database-focused university project to manage workshops, events, organizers, participants, registrations, payments and attendance — designed with ER diagrams, normalization and relational database design, with CRUD operations and SQL queries. | MySQL · SQL · PHP/PDO · HTML · CSS · JavaScript · XAMPP · phpMyAdmin · C++ |
 | [**Cinema Ticket Booking System**](https://github.com/ahadd-bin/CINEMA_TICKET_BOOKING) | A C++ application for movie ticket reservations — view available movies, select seats, book tickets and save booking details, demonstrating input/output, loops and file handling. | C++ |
 
 ## 🛠️ Technical Skills
 
-**Core stack:** C++ · PHP · JavaScript · HTML · CSS · MySQL
+**Currently learning & building with:** C++ · Data Structures and Algorithms · DBMS · SQL/MySQL · OOP · Operating Systems · Computer Networks · PHP · JavaScript · HTML · CSS
 
 <div align="center">
 
