@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="About Ahad Noor terminal">
+  <rect width="1200" height="330" rx="24" fill="#0d1117"/>
+  <rect width="1200" height="54" rx="24" fill="#161b22"/>
+  <circle cx="42" cy="27" r="11" fill="#ff5f56"/>
+  <circle cx="78" cy="27" r="11" fill="#ffbd2e"/>
+  <circle cx="114" cy="27" r="11" fill="#27c93f"/>
+  <text x="150" y="36" font-family="Consolas, monospace" font-size="22" fill="#8b949e">ahadd-bin — about</text>
+  <g font-family="Consolas, monospace" font-size="27">
+    <text x="55" y="112"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+    <text x="55" y="158" fill="#79c0ff">Ahad Noor — building practical software</text>
+    <text x="55" y="208"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> stack --list</tspan></text>
+    <text x="55" y="254" fill="#d2a8ff">C++ · PHP · JavaScript · HTML · CSS · MySQL</text>
+    <text x="55" y="302"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> status</tspan><tspan fill="#ffa657">  open to learning &amp; collaboration</tspan></text>
+  </g>
+</svg>
