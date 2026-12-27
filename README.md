@@ -57,6 +57,7 @@ I'm **Ahad Noor**, an undergraduate Computer Science student in my **3rd semeste
 
 ## 📫 Connect With Me
 
+- 💼 LinkedIn: [Ahad Noor](https://www.linkedin.com/in/ahad-noor-dev/)
 - 💻 GitHub: [@ahadd-bin](https://github.com/ahadd-bin)
 
 <div align="center">
