@@ -50,8 +50,9 @@ I'm **Ahad Noor**, an undergraduate Computer Science student in my **3rd semeste
 
 <div align="center">
 
-![Ahad Noor's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahadd-bin&show_icons=true&theme=tokyonight&hide_border=true)
-![Ahad Noor's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahadd-bin&layout=compact&theme=tokyonight&hide_border=true)
+![Ahad Noor's GitHub streak](https://streak-stats.demolab.com/?user=ahadd-bin&theme=tokyonight&hide_border=true)
+
+![Ahad Noor's contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ahadd-bin&theme=tokyo-night&hide_border=true)
 
 </div>
 
