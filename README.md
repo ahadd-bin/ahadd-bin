@@ -17,7 +17,7 @@ I'm **Ahad Noor**, an undergraduate Computer Science student in my **3rd semeste
 
 - 🎓 BSCS student at **MUST, Multan** · GitHub Student Developer Pack holder
 - 🔭 Currently developing skills in **C++, Data Structures and Algorithms, DBMS, SQL/MySQL, OOP, Operating Systems and Computer Networks**
-- 🌱 Exploring **AI/ML, Cybersecurity, Software Engineering, Database Engineering and Cloud Computing**
+- 🌱 Currently exploring **AI/ML, Cybersecurity, Software Engineering, Database Engineering and Cloud Computing** — learning in public and sharing progress as I build
 - 🤝 Open to learning, collaboration, internships and interesting project ideas
 - 💬 Ask me about my projects below
 
